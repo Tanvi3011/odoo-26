@@ -11,7 +11,7 @@ pip install -r requirements.txt
 ### Step 2: Configure Database
 Your MongoDB connection is already configured in `.env`:
 ```
-MONGO_DB_URL="mongodb+srv://rutangpatel0204_db_user:02042006@odoo.dzypg8j.mongodb.net/"
+MONGO_DB_URL="mongodb+srv://username_db_user:<password>@odoo.dzypg8j.mongodb.net/"
 DATABASE_NAME="dayflow_hrms"
 ```
 
